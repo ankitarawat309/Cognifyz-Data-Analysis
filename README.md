@@ -1,88 +1,57 @@
 # Cognifyz Data Analysis Project
 
-## Project Overview
-This project focuses on Exploratory Data Analysis (EDA) of a restaurant dataset containing information about restaurant locations, cuisines, ratings, pricing and online delivery services.
+## Restaurant Data Analysis Using Python
 
-The objective was to clean, analyse and visualize restaurant data to identify useful business insights and understand customer preferences and restaurant performance.
+This project focuses on analysing restaurant data to identify trends and patterns related to cuisines, ratings, pricing, online delivery and restaurant locations.
 
-## Dataset Information
-- Total Records: 9,551
-- Total Columns: 21
-- Missing Values: 9 (in the Cuisines column)
-- Duplicate Records: 0
+The analysis was completed as part of the Cognifyz Data Analysis Internship tasks.
 
-The missing cuisine values were handled during data cleaning.
-
-## Tools & Technologies Used
+## Tools & Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter/VS Code
+- Jupyter / VS Code
 
-## Project Tasks
+## Dataset Overview
+- Total Records: 9,551
+- Total Columns: 21
+- Missing Values: 9 in the Cuisines column
+- Duplicate Records: 0
 
-### Level 1: Basic Analysis
-1. Top Cuisines – Identified the most popular cuisines.
-2. City Analysis – Analysed restaurant distribution and average ratings across cities.
-3. Price Range Distribution – Examined the distribution of restaurants across price categories.
-4. Online Delivery – Analysed online delivery availability and its relationship with restaurant ratings.
+The dataset was cleaned by handling missing cuisine values and checking duplicate records.
 
-### Level 2: Advanced Analysis
-1. Restaurant Ratings – Examined rating distribution and calculated average ratings and votes.
-2. Cuisine Combinations – Identified the most common cuisine combinations and analysed their ratings.
-3. Geographic Analysis – Explored restaurant locations using longitude and latitude.
-4. Restaurant Chains – Identified frequently occurring restaurant names and analysed their performance.
+## Tasks Performed
 
-## Key Findings
+### Level 1
+1. Top Cuisines Analysis
+2. City Analysis
+3. Price Range Distribution
+4. Online Delivery Analysis
 
-- North Indian cuisine was the most common cuisine, appearing in 3,960 restaurants.
-- Chinese cuisine appeared in 2,735 restaurants.
-- Fast Food appeared in 1,986 restaurants.
+### Level 2
+1. Restaurant Ratings Analysis
+2. Cuisine Combination Analysis
+3. Geographic Analysis
+4. Restaurant Chains Analysis
+
+## Key Insights
+- North Indian was the most frequently listed cuisine.
+- New Delhi had the highest number of restaurants in the dataset.
 - Approximately 25.66% of restaurants offered online delivery.
-- Restaurants offering online delivery had a higher average rating (3.25) than restaurants without online delivery (2.47).
-
-## Visualizations
-The project includes eight visualizations covering:
-- Top 3 Cuisines
-- Top 10 Cities
-- Price Range Distribution
-- Online Delivery Analysis
-- Restaurant Ratings
-- Cuisine Combinations
-- Geographic Analysis
-- Restaurant Chains
-
-All visualization images are available in the `Visualizations` folder.
+- Restaurants offering online delivery had a higher average rating than those without it.
+- Restaurant ratings and cuisine combinations were analysed to identify patterns.
 
 ## Project Structure
 
 - `Dataset/` – Original and cleaned datasets
 - `Python Files/` – Python analysis script
-- `Visualizations/` – Generated charts and graphs
-- `Reports/` – Project analysis report
-- `README.md` – Project documentation
+- `Visualizations/` – Charts and graphs generated during analysis
+- `Reports/` – Detailed project report
 
-## How to Run the Project
-
-1. Clone or download this repository.
-2. Install the required Python libraries:
-
-   `pip install pandas numpy matplotlib seaborn`
-
-3. Open the project folder in VS Code.
-4. Run the Python analysis script:
-
-   `python "Python Files/cognifyz_analysis.py"`
+## AI Tools
+AI assistance was used for learning, understanding concepts and troubleshooting during project development. Data cleaning, analysis and visualisation were performed using Python.
 
 ## Conclusion
-This project helped develop practical skills in data cleaning, exploratory data analysis, statistical understanding and data visualization using Python.
-
-It also provided an opportunity to convert raw restaurant data into meaningful insights that can support business understanding and decision-making.
-
----
-
-**Project Category:** Data Analysis
-
-**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn
+This project provided practical experience in data cleaning, exploratory data analysis, statistical summaries and data visualisation. It helped develop an understanding of how raw restaurant data can be transformed into meaningful business insights.
